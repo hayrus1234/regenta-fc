@@ -442,10 +442,102 @@
 .award-rank-table .award-rank-value { color: #f5ca78; font-weight: 900; }
 .award-rank-first { background: linear-gradient(90deg, #49301966, transparent); }
 .award-rank-first td:first-child b, .award-rank-first .award-rank-value { color: #f5ca78; }
-@media(max-width:560px) {
+/* @media(max-width:560px) {
   .award-card-link { gap: 9px; padding: 13px 11px; }
   .award-card-link strong { font-size: 9px; }
   .award-rank-table th, .award-rank-table td { padding: 11px 9px; }
+} */
+
+/* =========================================
+   MOBILE AWARDS TABLE - GOLDEN BOOT & GLOVE
+   ========================================= */
+
+@media (max-width: 560px) {
+  .award-rank-table-wrap {
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  .award-rank-table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .award-rank-table th,
+  .award-rank-table td {
+    padding: 9px 4px;
+    font-size: 9px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .award-rank-table th {
+    font-size: 8px;
+    letter-spacing: 0.35px;
+  }
+
+  /* Rank column */
+  .award-rank-table th:nth-child(1),
+  .award-rank-table td:nth-child(1) {
+    width: 12%;
+  }
+
+  /* Player name column */
+  .award-rank-table th:nth-child(2),
+  .award-rank-table td:nth-child(2) {
+    width: 42%;
+    text-align: left;
+  }
+
+  /* Statistics columns */
+  .award-rank-table th:nth-child(n+3),
+  .award-rank-table td:nth-child(n+3) {
+    width: 15.3%;
+  }
+
+  /* Player names */
+  .award-rank-table td strong {
+    display: block;
+    font-size: 8px;
+    line-height: 1.2;
+    font-weight: 700;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .award-rank-table td:first-child b {
+    font-size: 9px;
+  }
+
+  /* Award summary banner */
+  .award-rank-summary {
+    margin: 12px 0 9px;
+    padding: 10px 6px;
+    font-size: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  /* Reduce hero height on mobile */
+  .award-rankings-main .award-feature-hero {
+    height: 390px !important;
+    min-height: 360px !important;
+    margin-bottom: 16px !important;
+  }
+}
+
+/* Extra-small phones */
+@media (max-width: 360px) {
+  .award-rank-table th,
+  .award-rank-table td {
+    padding-left: 3px;
+    padding-right: 3px;
+  }
+
+  .award-rank-table td strong {
+    font-size: 7px;
+  }
 }
 
 
