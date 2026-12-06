@@ -454,7 +454,7 @@ function AwardRankingsPage({kind,players,fixtures,playoffFixtures,onBack,onHome}
       }}
     >
       <img
-        src={isBoot ? "/boot.jpg" : "/glove.jpg"}
+        src={isBoot ? "/10.jpg" : "/11.jpg"}
         alt={isBoot ? "Golden Boot feature" : "Golden Glove feature"}
         style={{
           position: "absolute",
@@ -580,7 +580,7 @@ function HomePage({ playersCount, players, announcements, fixtures, playoffFixtu
     {key:"playoffs",title:"Playoffs",copy:"Quarter-finals · Semi-finals · Grand Final",count:progress.playoffCount,done:progress.playoffDone}
   ];
   return <>
-    <section className="hero"><img className="hero-image" src="/ron.jpg" alt="Cristiano Ronaldo"/><div className="hero-gradient"/><div className="hero-content"><div className="hero-tag">✦ REGENTA FC PRESENTS</div><h1>1ST<br/><span>ANNIVERSARY</span></h1><div className="hero-subtitle">SOLO CHAMPIONSHIP</div><p>One year of memories. Countless moments.<br/>A new chapter begins.</p><div className="hero-legacy">✦ MORE THAN A GAME. IT'S A LEGACY.</div></div></section>
+    <section className="hero"><img className="hero-image" src="/1.jpg" alt="Cristiano Ronaldo"/><div className="hero-gradient"/><div className="hero-content"><div className="hero-tag">✦ REGENTA FC PRESENTS</div><h1>1ST<br/><span>ANNIVERSARY</span></h1><div className="hero-subtitle">SOLO CHAMPIONSHIP</div><p>One year of memories. Countless moments.<br/>A new chapter begins.</p><div className="hero-legacy">✦ MORE THAN A GAME. IT'S A LEGACY.</div></div></section>
     <main className="home-main">
       <section className="stats-grid"><div className="stat-card"><h2>{playersCount||"64+"}</h2><p>PLAYERS</p></div><div className="stat-card"><h2>08</h2><p>GROUPS</p></div><div className="stat-card"><h2>32</h2><p>QUALIFIERS</p></div></section>
       <section className="home-section stage-road-card"><div className="section-label">TOURNAMENT PROGRESSION</div><h2>{stageLabel}</h2><p>{stageCopy}</p><div className="stage-counts"><span><b>{progress.groupCompleted}/{progress.groupCount}</b> GROUP MATCHES</span><span><b>{progress.superCompleted}/{progress.superCount}</b> SUPER LEAGUE</span><span><b>{progress.playoffCompleted}/{progress.playoffCount}</b> PLAYOFFS</span></div></section>
